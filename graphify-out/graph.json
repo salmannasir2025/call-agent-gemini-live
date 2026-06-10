@@ -1,0 +1,931 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "gemini_agent.py",
+      "file_type": "code",
+      "source_file": "gemini_agent.py",
+      "source_location": "L1",
+      "id": "gemini_agent",
+      "community": 1,
+      "norm_label": "gemini_agent.py"
+    },
+    {
+      "label": "audio_input_streamer()",
+      "file_type": "code",
+      "source_file": "gemini_agent.py",
+      "source_location": "L22",
+      "id": "gemini_agent_audio_input_streamer",
+      "community": 1,
+      "norm_label": "audio_input_streamer()"
+    },
+    {
+      "label": "audio_output_player()",
+      "file_type": "code",
+      "source_file": "gemini_agent.py",
+      "source_location": "L42",
+      "id": "gemini_agent_audio_output_player",
+      "community": 1,
+      "norm_label": "audio_output_player()"
+    },
+    {
+      "label": "run_live_agent()",
+      "file_type": "code",
+      "source_file": "gemini_agent.py",
+      "source_location": "L74",
+      "id": "gemini_agent_run_live_agent",
+      "community": 1,
+      "norm_label": "run_live_agent()"
+    },
+    {
+      "label": "Captures hardware microphone array and streams raw PCM bytes to Gemini Live.",
+      "file_type": "rationale",
+      "source_file": "gemini_agent.py",
+      "source_location": "L23",
+      "id": "gemini_agent_rationale_23",
+      "community": 1,
+      "norm_label": "captures hardware microphone array and streams raw pcm bytes to gemini live."
+    },
+    {
+      "label": "Listens to the active Gemini Live WebSocket and pushes sound buffers to speakers",
+      "file_type": "rationale",
+      "source_file": "gemini_agent.py",
+      "source_location": "L43",
+      "id": "gemini_agent_rationale_43",
+      "community": 1,
+      "norm_label": "listens to the active gemini live websocket and pushes sound buffers to speakers"
+    },
+    {
+      "label": "Initializes the Multimodal Live WebSocket handshake pipeline.",
+      "file_type": "rationale",
+      "source_file": "gemini_agent.py",
+      "source_location": "L75",
+      "id": "gemini_agent_rationale_75",
+      "community": 1,
+      "norm_label": "initializes the multimodal live websocket handshake pipeline."
+    },
+    {
+      "label": "run_agent_ui.sh",
+      "file_type": "code",
+      "source_file": "run_agent_ui.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "id": "run_agent_ui",
+      "community": 5,
+      "norm_label": "run_agent_ui.sh"
+    },
+    {
+      "label": "run_agent_ui.sh script",
+      "file_type": "code",
+      "source_file": "run_agent_ui.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "id": "home_salman_documents_projects_call_agent_gemini_live_run_agent_ui_sh__entry",
+      "community": 5,
+      "norm_label": "run_agent_ui.sh script"
+    },
+    {
+      "label": "is_running()",
+      "file_type": "code",
+      "source_file": "run_agent_ui.sh",
+      "source_location": "L7",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "id": "run_agent_ui_is_running",
+      "community": 5,
+      "norm_label": "is_running()"
+    },
+    {
+      "label": "test_api.py",
+      "file_type": "code",
+      "source_file": "test_api.py",
+      "source_location": "L1",
+      "id": "test_api",
+      "community": 6,
+      "norm_label": "test_api.py"
+    },
+    {
+      "label": "test_model()",
+      "file_type": "code",
+      "source_file": "test_api.py",
+      "source_location": "L24",
+      "id": "test_api_test_model",
+      "community": 6,
+      "norm_label": "test_model()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "test_api.py",
+      "source_location": "L36",
+      "id": "test_api_main",
+      "community": 6,
+      "norm_label": "main()"
+    },
+    {
+      "label": "ui_main.py",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L1",
+      "id": "ui_main",
+      "community": 2,
+      "norm_label": "ui_main.py"
+    },
+    {
+      "label": "GeminiLiveAgentUI",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L22",
+      "id": "ui_main_geminiliveagentui",
+      "community": 2,
+      "norm_label": "geminiliveagentui"
+    },
+    {
+      "label": "QMainWindow",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "qmainwindow",
+      "community": 2,
+      "norm_label": "qmainwindow"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L23",
+      "id": "ui_main_geminiliveagentui_init",
+      "community": 2,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".setup_ui()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L144",
+      "id": "ui_main_geminiliveagentui_setup_ui",
+      "community": 2,
+      "norm_label": ".setup_ui()"
+    },
+    {
+      "label": ".log_entry()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L302",
+      "id": "ui_main_geminiliveagentui_log_entry",
+      "community": 7,
+      "norm_label": ".log_entry()"
+    },
+    {
+      "label": ".clear_logs()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L314",
+      "id": "ui_main_geminiliveagentui_clear_logs",
+      "community": 7,
+      "norm_label": ".clear_logs()"
+    },
+    {
+      "label": ".apply_prompt_config()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L319",
+      "id": "ui_main_geminiliveagentui_apply_prompt_config",
+      "community": 7,
+      "norm_label": ".apply_prompt_config()"
+    },
+    {
+      "label": ".toggle_agent_state()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L326",
+      "id": "ui_main_geminiliveagentui_toggle_agent_state",
+      "community": 4,
+      "norm_label": ".toggle_agent_state()"
+    },
+    {
+      "label": ".start_agent()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L332",
+      "id": "ui_main_geminiliveagentui_start_agent",
+      "community": 4,
+      "norm_label": ".start_agent()"
+    },
+    {
+      "label": ".stop_agent()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L353",
+      "id": "ui_main_geminiliveagentui_stop_agent",
+      "community": 4,
+      "norm_label": ".stop_agent()"
+    },
+    {
+      "label": ".run_voice_pipeline()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L378",
+      "id": "ui_main_geminiliveagentui_run_voice_pipeline",
+      "community": 1,
+      "norm_label": ".run_voice_pipeline()"
+    },
+    {
+      "label": ".closeEvent()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L523",
+      "id": "ui_main_geminiliveagentui_closeevent",
+      "community": 4,
+      "norm_label": ".closeevent()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "ui_main.py",
+      "source_location": "L530",
+      "id": "ui_main_main",
+      "community": 2,
+      "norm_label": "main()"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme",
+      "community": 0,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "\ud83c\udf99\ufe0f Call Agent Gemini Live",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_call_agent_gemini_live",
+      "community": 0,
+      "norm_label": "\ud83c\udf99\ufe0f call agent gemini live"
+    },
+    {
+      "label": "\ud83d\ude80 Core Features",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "id": "readme_core_features",
+      "community": 0,
+      "norm_label": "\ud83d\ude80 core features"
+    },
+    {
+      "label": "\ud83d\udcca Architectural Workflow & System Topology",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L20",
+      "id": "readme_architectural_workflow_system_topology",
+      "community": 0,
+      "norm_label": "\ud83d\udcca architectural workflow & system topology"
+    },
+    {
+      "label": "\u2699\ufe0f Installation & Sandbox Setup",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "id": "readme_installation_sandbox_setup",
+      "community": 3,
+      "norm_label": "\u2699\ufe0f installation & sandbox setup"
+    },
+    {
+      "label": "1. Prerequisites",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "id": "readme_1_prerequisites",
+      "community": 3,
+      "norm_label": "1. prerequisites"
+    },
+    {
+      "label": "2. Clone & Environment Configuration",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L58",
+      "id": "readme_2_clone_environment_configuration",
+      "community": 3,
+      "norm_label": "2. clone & environment configuration"
+    },
+    {
+      "label": "3. API Key Setup",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "id": "readme_3_api_key_setup",
+      "community": 3,
+      "norm_label": "3. api key setup"
+    },
+    {
+      "label": "\u25b6\ufe0f How to Launch",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L80",
+      "id": "readme_how_to_launch",
+      "community": 0,
+      "norm_label": "\u25b6\ufe0f how to launch"
+    },
+    {
+      "label": "Launching the Desktop UI",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L82",
+      "id": "readme_launching_the_desktop_ui",
+      "community": 0,
+      "norm_label": "launching the desktop ui"
+    },
+    {
+      "label": "Launching the CLI Sandbox",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "id": "readme_launching_the_cli_sandbox",
+      "community": 0,
+      "norm_label": "launching the cli sandbox"
+    },
+    {
+      "label": "\ud83d\udce7 Corporate Contact & Enterprise Support",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L97",
+      "id": "readme_corporate_contact_enterprise_support",
+      "community": 0,
+      "norm_label": "\ud83d\udce7 corporate contact & enterprise support"
+    },
+    {
+      "label": "\u2696\ufe0f Open-Source Academic Licensing & Disclaimer",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L104",
+      "id": "readme_open_source_academic_licensing_disclaimer",
+      "community": 0,
+      "norm_label": "\u2696\ufe0f open-source academic licensing & disclaimer"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "gemini_agent",
+      "target": "gemini_agent_audio_input_streamer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "gemini_agent",
+      "target": "gemini_agent_audio_output_player",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "gemini_agent",
+      "target": "gemini_agent_run_live_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "gemini_agent_rationale_23",
+      "target": "gemini_agent_audio_input_streamer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "gemini_agent_run_live_agent",
+      "target": "gemini_agent_audio_input_streamer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "ui_main.py",
+      "source_location": "L475",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_run_voice_pipeline",
+      "target": "gemini_agent_audio_input_streamer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "gemini_agent_rationale_43",
+      "target": "gemini_agent_audio_output_player",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "gemini_agent_run_live_agent",
+      "target": "gemini_agent_audio_output_player",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "ui_main.py",
+      "source_location": "L476",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_run_voice_pipeline",
+      "target": "gemini_agent_audio_output_player"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "gemini_agent.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "gemini_agent_rationale_75",
+      "target": "gemini_agent_run_live_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "run_agent_ui.sh",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "run_agent_ui",
+      "target": "home_salman_documents_projects_call_agent_gemini_live_run_agent_ui_sh__entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "run_agent_ui.sh",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "run_agent_ui",
+      "target": "run_agent_ui_is_running",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "run_agent_ui.sh",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "call",
+      "source": "home_salman_documents_projects_call_agent_gemini_live_run_agent_ui_sh__entry",
+      "target": "run_agent_ui_is_running",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "test_api.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "test_api",
+      "target": "test_api_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "test_api.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "test_api",
+      "target": "test_api_test_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "test_api.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "test_api_main",
+      "target": "test_api_test_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "ui_main",
+      "target": "ui_main_geminiliveagentui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L530",
+      "weight": 1.0,
+      "source": "ui_main",
+      "target": "ui_main_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "qmainwindow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L319",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_apply_prompt_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L314",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_clear_logs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L523",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_closeevent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L302",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L378",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_run_voice_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_setup_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_start_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L353",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_stop_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L326",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui",
+      "target": "ui_main_geminiliveagentui_toggle_agent_state",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L544",
+      "weight": 1.0,
+      "source": "ui_main_main",
+      "target": "ui_main_geminiliveagentui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_init",
+      "target": "ui_main_geminiliveagentui_setup_ui",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L300",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_setup_ui",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L321",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_apply_prompt_config",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L316",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_clear_logs",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L401",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_run_voice_pipeline",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L334",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_start_agent",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L357",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_stop_agent",
+      "target": "ui_main_geminiliveagentui_log_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L330",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_toggle_agent_state",
+      "target": "ui_main_geminiliveagentui_start_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L328",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_toggle_agent_state",
+      "target": "ui_main_geminiliveagentui_stop_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L350",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_start_agent",
+      "target": "ui_main_geminiliveagentui_run_voice_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "ui_main.py",
+      "source_location": "L527",
+      "weight": 1.0,
+      "source": "ui_main_geminiliveagentui_closeevent",
+      "target": "ui_main_geminiliveagentui_stop_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_call_agent_gemini_live",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "readme_call_agent_gemini_live",
+      "target": "readme_architectural_workflow_system_topology",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "readme_call_agent_gemini_live",
+      "target": "readme_core_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "readme_call_agent_gemini_live",
+      "target": "readme_corporate_contact_enterprise_support",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "readme_call_agent_gemini_live",
+      "target": "readme_how_to_launch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "readme_call_agent_gemini_live",
+      "target": "readme_installation_sandbox_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "readme_call_agent_gemini_live",
+      "target": "readme_open_source_academic_licensing_disclaimer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "readme_installation_sandbox_setup",
+      "target": "readme_1_prerequisites",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "readme_installation_sandbox_setup",
+      "target": "readme_2_clone_environment_configuration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "readme_installation_sandbox_setup",
+      "target": "readme_3_api_key_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "readme_how_to_launch",
+      "target": "readme_launching_the_cli_sandbox",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "readme_how_to_launch",
+      "target": "readme_launching_the_desktop_ui",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "48617ee0e806ef0bc053f9f6d69120c7a6a56d26"
+}

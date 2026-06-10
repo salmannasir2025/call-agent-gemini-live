@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Dynamic absolute paths configuration
-PROJECT_DIR="/home/salman/Documents/projects/call-agent-gemini-live"
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Function to check if the PyQt6 app is already running
 is_running() {

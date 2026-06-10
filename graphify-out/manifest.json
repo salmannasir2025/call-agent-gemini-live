@@ -1,0 +1,32 @@
+{
+  "gemini_agent.py": {
+    "mtime": 1779311205.051838,
+    "ast_hash": "fe98fb2671c2af76019ffd78a3940e88",
+    "semantic_hash": ""
+  },
+  "run_agent_ui.sh": {
+    "mtime": 1781065763.5395017,
+    "ast_hash": "aab8a8c49773fc623d8c0e9c908a3c3b",
+    "semantic_hash": ""
+  },
+  "test_api.py": {
+    "mtime": 1779309505.6111743,
+    "ast_hash": "78aea550e8ae5e7868360ec41afd96bf",
+    "semantic_hash": ""
+  },
+  "ui_main.py": {
+    "mtime": 1781065785.5700333,
+    "ast_hash": "26878e43270f6bcd917f57862ffa0927",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1779312976.08716,
+    "ast_hash": "279ad8c7b72833c79f741d59001052fd",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1779307656.8772025,
+    "ast_hash": "f3aabac23276ec22b62a87f2448efd5c",
+    "semantic_hash": ""
+  }
+}
